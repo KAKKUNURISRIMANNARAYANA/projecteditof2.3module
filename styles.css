@@ -1,0 +1,58 @@
+/* ...existing styles... */
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,Segoe UI,Roboto,Arial}
+.app-shell{display:flex;min-height:100vh;flex-direction:column}
+header,footer{padding:12px 20px;background:#0b5ed7;color:#fff}
+
+/* Edited: Added light background color for the main content area */
+main{flex:1;padding:20px;background:#f8fafc} 
+
+.card{background:#fff;border:1px solid #e5e7eb;border-radius:8px;padding:16px;margin-bottom:16px}
+
+/* Edited: Added text-decoration: none to remove underlines and added hover effects */
+.button{
+  display: inline-block; /* Ensures padding works well for Link components */
+  background:#0b5ed7;
+  color:#fff !important; /* Forces text color to stay white */
+  border:none;
+  border-radius:6px;
+  padding:10px 14px;
+  cursor:pointer;
+  text-decoration: none; /* REMOVES UNDERLINE */
+  transition: all 0.2s ease;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* Edited: Darker background and no underline on hover */
+.button:hover{
+  background:#261b8b;
+  text-decoration: none; /* REMOVES UNDERLINE ON HOVER */
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.input{width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:6px;margin:6px 0}
+
+/* Edited: Global fix for any Link that might be behaving like a button */
+a.button {
+  text-decoration: none;
+}
+
+.link{color:#0b5ed7;text-decoration:none}
+.grid{display:grid;gap:16px}
+.grid.cols-2{grid-template-columns:1fr 1fr}
+.grid.cols-3{grid-template-columns:repeat(3,1fr)}
+.left-image{background:url('https://images.unsplash.com/photo-1523275335684-37898b6baf30') center/cover no-repeat;height:100%;}
+.auth-layout{display:grid;grid-template-columns:1fr 1fr;min-height:70vh}
+.error{color:#d00;font-size:12px}
+.navbar a{color:#fff;margin-right:12px;text-decoration: none;} /* Clean navbar */
+.flex{display:flex;gap:8px;align-items:center}
+.badge{display:inline-block;padding:2px 8px;border-radius:999px;background:#eef2ff;color:#3730a3;font-size:12px}
+.tabs select{padding:8px;border-radius:6px;border:1px solid #cbd5e1}
+
+/* Edited: Added soft color for labels */
+label {
+  display: block;
+  font-weight: 500;
+  margin-top: 10px;
+  color: #475569;
+}
